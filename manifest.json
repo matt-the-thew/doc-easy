@@ -19,5 +19,5 @@
       "description": "Run foo on this page."
     }
   },
-  "permissions": ["activeTab", "tabCapture"]
+  "permissions": ["activeTab", "tabCapture", "scripting", "storage"]
 }

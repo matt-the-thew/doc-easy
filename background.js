@@ -21,6 +21,13 @@ async function onClick() {
     await chrome.action.setBadgeText({
       text: "ON",
     });
+
+    await chrome.scripting.insertCSS({
+      target: {
+        tabId: activeTabObject.id,
+      },
+      files: ["css/center.css"],
+    });
   } else if (currentBadgeText == "ON") {
     await chrome.action.setBadgeBackgroundColor({
       color: "#F00",
@@ -28,6 +35,13 @@ async function onClick() {
 
     await chrome.action.setBadgeText({
       text: "OFF",
+    });
+
+    await chrome.scripting.removeCSS({
+      target: {
+        tabId: activeTabObject.id,
+      },
+      files: ["css/center.css"],
     });
   }
 }
