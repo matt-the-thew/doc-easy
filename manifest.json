@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Doc Easy",
+  "version": "1.0",
+  "description": "Documentation reader mode",
+  "action": {
+    "default_icon": "images/docs-icon.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "commands": {
+    "run-foo": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Period",
+        "mac": "Command+Shift+Period"
+      },
+      "description": "Run foo on this page."
+    }
+  },
+  "permissions": ["activeTab", "tabCapture"]
+}
