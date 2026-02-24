@@ -1,4 +1,8 @@
 body {
-  width: 60vw;
+  width: 40rem;
   margin: 0 auto;
+}
+
+body.doc-easy-styles-have-been-loaded {
+  background-color: burlywood;
 }
